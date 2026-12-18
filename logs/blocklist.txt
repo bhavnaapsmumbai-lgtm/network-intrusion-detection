@@ -1,0 +1,1 @@
+2026-12-18T19:20:21.559797 BLOCKED 203.0.113.50 LAB Possible TCP port scan (SYN flood to many ports); LAB Suspicious HTTP request - SQL injection attempt

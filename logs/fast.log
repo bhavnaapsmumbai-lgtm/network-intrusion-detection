@@ -1,0 +1,9 @@
+12/18/2026-19:03:50.529150  [**] [1:1000001:1] LAB ICMP ping request detected [**] [Classification: (null)] [Priority: 3] {ICMP} 172.26.90.87:8 -> 1.1.1.1:0
+12/18/2026-19:03:51.530721  [**] [1:1000001:1] LAB ICMP ping request detected [**] [Classification: (null)] [Priority: 3] {ICMP} 172.26.90.87:8 -> 1.1.1.1:0
+12/18/2026-19:03:52.532420  [**] [1:1000001:1] LAB ICMP ping request detected [**] [Classification: (null)] [Priority: 3] {ICMP} 172.26.90.87:8 -> 1.1.1.1:0
+12/18/2026-19:04:55.707091  [**] [1:1000001:1] LAB ICMP ping request detected [**] [Classification: (null)] [Priority: 3] {ICMP} 172.26.90.87:8 -> 1.1.1.1:0
+12/18/2026-19:04:56.708923  [**] [1:1000001:1] LAB ICMP ping request detected [**] [Classification: (null)] [Priority: 3] {ICMP} 172.26.90.87:8 -> 1.1.1.1:0
+12/18/2026-19:04:57.710845  [**] [1:1000001:1] LAB ICMP ping request detected [**] [Classification: (null)] [Priority: 3] {ICMP} 172.26.90.87:8 -> 1.1.1.1:0
+12/18/2026-19:14:25.899831  [**] [1:1000002:1] LAB Possible TCP port scan (SYN flood to many ports) [**] [Classification: (null)] [Priority: 3] {TCP} 172.26.90.87:43461 -> 172.26.80.1:113
+12/18/2026-19:15:46.146592  [**] [1:1000003:1] LAB Suspicious HTTP request - SQL injection attempt [**] [Classification: (null)] [Priority: 3] {TCP} 172.26.90.87:41694 -> 104.20.23.154:80
+12/18/2026-19:16:02.794658  [**] [1:1000004:1] LAB Suspicious HTTP request - sqlmap scanner user agent [**] [Classification: (null)] [Priority: 3] {TCP} 172.26.90.87:48624 -> 104.20.23.154:80

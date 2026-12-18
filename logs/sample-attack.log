@@ -1,0 +1,2 @@
+12/18/2026-19:20:00.000000  [**] [1:1000002:1] LAB Possible TCP port scan (SYN flood to many ports) [**] [Classification: (null)] [Priority: 3] {TCP} 203.0.113.50:4444 -> 172.26.90.87:22
+12/18/2026-19:20:05.000000  [**] [1:1000003:1] LAB Suspicious HTTP request - SQL injection attempt [**] [Classification: (null)] [Priority: 3] {TCP} 203.0.113.50:5555 -> 172.26.90.87:80
